@@ -7,7 +7,7 @@ window.PORTFOLIO = {
   "email": "shahryargujjar35@gmail.com",
   "phone": "03714698233",
   "accent": "#20d6c2",
-  "portrait": "assets/portrait.jpg",
+  "portrait": "portrait.jpg",
   "alternatePortrait": "",
   "links": {
     "whatsapp": "https://wa.me/923714698233",

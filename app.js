@@ -8,7 +8,7 @@
   const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches,fine=matchMedia('(pointer: fine)').matches;
   if(/^#[0-9a-f]{6}$/i.test(c.accent||''))document.documentElement.style.setProperty('--accent',c.accent);
   document.title=c.name+' | Portfolio';document.querySelector('meta[name="description"]').content=c.intro||'';
-  const alternate=new URLSearchParams(location.search).get('portrait')==='2';const portrait=safeUrl(alternate?c.alternatePortrait:c.portrait,true)||'assets/portrait.jpg';
+  const alternate=new URLSearchParams(location.search).get('portrait')==='2';const portrait=safeUrl(alternate?c.alternatePortrait:c.portrait,true)||'portrait.jpg';
   ['hero-photo','about-photo'].forEach(id=>{$(id).src=id==='about-photo'?document.querySelector('.about-src').src:portrait;$(id).alt='Portrait of '+c.name});
       $('hero-name').textContent=c.firstName||c.name;$('hero-role').textContent=c.role;$('floating-role').textContent=c.role;$('hero-location').textContent=c.location;$('hero-intro').textContent=c.intro;$('about-copy').textContent=c.about;$('contact-name').textContent=c.name+' · '+c.role;
   $('portrait-switch').href='?portrait='+(alternate?'1':'2');$('portrait-switch').hidden=true;
